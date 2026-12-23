@@ -17,7 +17,7 @@ Control code for the two-joint (2-DOF) robot arm of my VEX Robotics Competition 
 
 ### Working with the hardware team
 
-I worked with the hardware engineers to calibrate motor outputs, sensor feedback and trajectory accuracy.
+I worked with the hardware team to tune motor outputs. The arm is driver-controlled: this code does not use sensors or autonomous trajectories.
 
 ### Files
 
@@ -34,7 +34,7 @@ Mã điều khiển cánh tay robot hai khớp (vai, khuỷu) của đội thi V
 
 - Vai điều khiển bằng nút L1/L2, khuỷu bằng R1/R2.
 - Buông nút thì khớp dừng ở chế độ `hold`, giữ nguyên vị trí chứ không rơi xuống theo trọng lực.
-- Phối hợp với nhóm phần cứng cân chỉnh động cơ, cảm biến và độ chính xác quỹ đạo.
+- Phối hợp với nhóm phần cứng cân chỉnh động cơ. Cánh tay do người lái điều khiển, mã này không dùng cảm biến hay chạy tự động.
 
 ---
 
